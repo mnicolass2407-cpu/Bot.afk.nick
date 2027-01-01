@@ -1,8 +1,11 @@
 .github/workflows/afk.yml
-name: Minecraft NPC Bot 24/7
 
+
+
+
+name: Minecraft NPC Bot 24/7
 on:
-  push:
+  push:qq
     branches: [ main ]
   workflow_dispatch: # Permite encender el NPC de forma manual desde el panel web
 
